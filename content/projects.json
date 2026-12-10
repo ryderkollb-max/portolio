@@ -1,0 +1,66 @@
+[
+  {
+    "slug": "caoirigh",
+    "title": "Caoirigh",
+    "type": "Documentary",
+    "year": "2025",
+    "location": "Ireland",
+    "video": "",
+    "cover": "images/projects/caoirigh/cover.jpg",
+    "description": ["Replace this with one or two sentences about the film: the subject, the look, how you approached it."],
+    "stills": [
+      { "src": "images/projects/caoirigh/01.jpg" },
+      { "src": "images/projects/caoirigh/02.jpg", "half": true },
+      { "src": "images/projects/caoirigh/03.jpg", "half": true }
+    ],
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"], ["Format", "Digital"]]
+  },
+  {
+    "slug": "hawaiian-airlines",
+    "title": "Hawaiian Airlines",
+    "type": "Commercial",
+    "year": "2026",
+    "location": "Oʻahu",
+    "video": "",
+    "cover": "images/projects/hawaiian-airlines/cover.jpg",
+    "description": ["16mm commercial footage shot on Oʻahu."],
+    "stills": [{ "src": "images/projects/hawaiian-airlines/01.jpg" }],
+    "credits": [["Cinematography", "Ryder Koll-Bravmann"], ["Format", "16mm"]]
+  },
+  {
+    "slug": "violet-hour",
+    "title": "Violet Hour",
+    "type": "Music video",
+    "year": "2025",
+    "location": "",
+    "video": "",
+    "cover": "images/projects/violet-hour/cover.jpg",
+    "description": ["Music video for Harrlow."],
+    "stills": [{ "src": "images/projects/violet-hour/01.jpg" }],
+    "credits": [["Artist", "Harrlow"], ["Cinematography", "Ryder Koll-Bravmann"]]
+  },
+  {
+    "slug": "maeve",
+    "title": "Maeve",
+    "type": "Narrative short",
+    "year": "2025",
+    "location": "",
+    "video": "",
+    "cover": "images/projects/maeve/cover.jpg",
+    "description": ["Add a short logline here."],
+    "stills": [{ "src": "images/projects/maeve/01.jpg" }],
+    "credits": [["Cinematography", "Ryder Koll-Bravmann"]]
+  },
+  {
+    "slug": "farm-league",
+    "title": "Farm League",
+    "type": "Documentary",
+    "year": "2026",
+    "location": "Oʻahu and Northern California",
+    "video": "",
+    "cover": "images/projects/farm-league/cover.jpg",
+    "description": ["Documentary work for director Britton Caillouette, shot across 16mm, 35mm, VHS and digital."],
+    "stills": [{ "src": "images/projects/farm-league/01.jpg" }],
+    "credits": [["Director", "Britton Caillouette"], ["Cinematography and edit", "Ryder Koll-Bravmann"]]
+  }
+]
