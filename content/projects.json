@@ -5,7 +5,7 @@
     "type": "Documentary",
     "year": "2025",
     "location": "Ireland",
-    "video": "https://filmfreeway.com/Caoirigh",
+    "video": "",
     "cover": "images/projects/caoirigh/cover.jpg",
     "description": ["Set against the enduring beauty of rural Ireland, Caoirigh explores the dying tradition of sheep farming and wool production. Through landscapes, labor, and lineage, this film traces the thread between heritage, hardship, and the hands that keep ancient crafts alive."],
     "stills": [
@@ -14,7 +14,6 @@
       { "src": "images/projects/caoirigh/03.jpg", "half": true }
     ],
     "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"], ["Format", "Digital"]]
-
   },
   {
     "slug": "violet-hour",
@@ -24,7 +23,7 @@
     "location": "",
     "video": "https://www.youtube.com/watch?v=BjZnmRyV1oA",
     "cover": "images/projects/violet-hour/cover.jpg",
-    "description": [""Violet Hour" by Harlow from the album 'Dumb Luck'."],
+    "description": ["\"Violet Hour\" by Harrlow, from the album Dumb Luck."],
     "stills": [{ "src": "images/projects/violet-hour/01.jpg" }],
     "credits": [["Artist", "Harrlow"], ["Cinematography", "Ryder Koll-Bravmann"]]
   },
@@ -36,9 +35,8 @@
     "location": "",
     "video": "https://vimeo.com/1172975771",
     "cover": "images/projects/maeve/cover.jpg",
-    "description": ["In the aftermath of a loved one’s death, Maeve travels to the beautiful coast of Sonoma, hoping solitude will bring clarity.."],
+    "description": ["In the aftermath of a loved one’s death, Maeve travels to the beautiful coast of Sonoma, hoping solitude will bring clarity."],
     "stills": [{ "src": "images/projects/maeve/01.jpg" }],
     "credits": [["Cinematography", "Ryder Koll-Bravmann"]]
+  }
 ]
-}
-
