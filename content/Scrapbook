@@ -1,0 +1,11 @@
+{
+  "intro": "Photographs, frames and found moments.",
+  "photos": [
+    { "src": "images/scrapbook/01.jpg", "alt": "" },
+    { "src": "images/scrapbook/02.jpg", "alt": "" },
+    { "src": "images/scrapbook/03.jpg", "alt": "" },
+    { "src": "images/scrapbook/04.jpg", "alt": "" },
+    { "src": "images/scrapbook/05.jpg", "alt": "" },
+    { "src": "images/scrapbook/06.jpg", "alt": "" }
+  ]
+}
