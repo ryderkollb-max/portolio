@@ -1,10 +1,24 @@
 [
   {
+    "slug": "crumhorn-at-the-function",
+    "title": "Crumhorn at the Function",
+    "type": "Narrative short",
+    "year": "2026",
+    "location": "",
+    "featured": true,
+    "video": "https://vimeo.com/1173830114/6bc721e3d4",
+    "cover": "images/projects/crumhorn-at-the-function/cover.jpg",
+    "description": ["After his early music quartet's last recital before college graduation, Jake has an unexpected run-in with his freshman year roommate and decides he must play one more show."],
+    "stills": [{ "src": "images/projects/crumhorn-at-the-function/01.jpg" }],
+    "credits": [["Written and Directed by", "Nativ Berkovitz-Rave and Ryan Bernstein"], ["Director of Photography", "Ryder Koll-Bravmann"]]
+  },
+  {
     "slug": "violet-hour",
     "title": "Violet Hour",
     "type": "Music video",
     "year": "2026",
     "location": "",
+    "featured": true,
     "video": "https://www.youtube.com/watch?v=BjZnmRyV1oA",
     "cover": "images/projects/violet-hour/cover.jpg",
     "description": ["\"Violet Hour\" by Harrlow, from the album Dumb Luck."],
@@ -17,39 +31,29 @@
     "type": "Narrative short",
     "year": "2025",
     "location": "",
+    "featured": true,
     "video": "https://vimeo.com/1172975771",
     "cover": "images/projects/maeve/cover.jpg",
     "description": ["In the aftermath of a loved one’s death, Maeve travels to the beautiful coast of Sonoma, hoping solitude will bring clarity."],
     "stills": [{ "src": "images/projects/maeve/01.jpg" }],
     "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"]]
   },
-    {
+  {
     "slug": "caoirigh",
     "title": "Caoirigh",
     "type": "Documentary",
     "year": "2025",
     "location": "Ireland",
-    "video": "https://vimeo.com/1255289714?share=copy&fl=sv&fe=ci",
+    "featured": true,
+    "video": "https://vimeo.com/1255289714",
     "cover": "images/projects/caoirigh/cover.jpg",
     "description": ["Set against the enduring beauty of rural Ireland, Caoirigh explores the dying tradition of sheep farming and wool production. Through landscapes, labor, and lineage, this film traces the thread between heritage, hardship, and the hands that keep ancient crafts alive."],
     "stills": [
       { "src": "images/projects/caoirigh/01.jpg" },
       { "src": "images/projects/caoirigh/02.jpg", "half": true },
       { "src": "images/projects/caoirigh/03.jpg", "half": true }
+    ],
     "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"], ["Format", "Digital"]]
-  },
-  {
-    "slug": "crumhorn-at-the-function",
-    "title": "Crumhorn at the Function",
-    "type": "Narrative short",
-    "year": "2026",
-    "location": "",
-    "featured": true,
-    "video": "https://vimeo.com/1173830114/6bc721e3d4",
-    "cover": "images/projects/crumhorn-at-the-function/cover.jpg",
-    "description": ["After his early music quartet's last recital before college graduation, Jake has an unexpected run-in with his freshman year roommate and decides he must play one more show."],
-    "stills": [{ "src": "images/projects/crumhorn-at-the-function/01.jpg" }],
-    "credits": [["Written and Directed by", "Nativ Berkovitz-Rave and Ryan Bernstein"], ["Director of Photography", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "phoebe",
