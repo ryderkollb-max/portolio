@@ -29,8 +29,8 @@ function cardImg(p){const y=ytId(p.video),f=y?`https://i.ytimg.com/vi/${y}/hqdef
 window.vthumb=(el,u)=>{el.onerror=()=>el.remove();fetch('https://vimeo.com/api/oembed.json?width=1280&url='+encodeURIComponent(u)).then(r=>r.json()).then(j=>{el.src=j.thumbnail_url}).catch(()=>el.remove())};
 const card=p=>`<a class="card" href="#/work/${esc(p.slug)}"><figure data-l="${p.video?'Play':'View'}">${cardImg(p)}</figure><div class="meta"><h2>${esc(p.title)}</h2><span>${esc([p.type,p.year].filter(Boolean).join(', '))}</span></div></a>`;
 const home=()=>{const f=P.filter(p=>p.featured);return hero()+`<section class="featured" id="work"><h2 class="sec">Selected work</h2><div class="grid">${(f.length?f:P).map(card).join('')}</div><a class="more" href="#/all">View all work</a></section>`};
-function all(){const types=[...new Set(P.map(p=>p.type).filter(Boolean))];
- return `<section class="page"><h1 class="t">All work</h1><div class="filters"><button class="link-btn on" data-f="">All</button>${types.map(t=>`<button class="link-btn" data-f="${esc(t)}">${esc(t)}</button>`).join('')}</div><div class="grid">${P.map(p=>`<div class="gi" data-t="${esc(p.type)}">${card(p)}</div>`).join('')}</div></section>`}
+function all(){const c=P.filter(p=>p.type==='Commercial'),f=P.filter(p=>p.type!=='Commercial');
+ return `<section class="page"><h1 class="t">All work</h1><div class="grid" style="margin-top:48px">${f.map(card).join('')}</div><h2 class="sec" style="margin:clamp(72px,9vw,120px) 0 32px">Commercial</h2>${c.length?`<div class="grid">${c.map(card).join('')}</div>`:'<p class="mute">Commercial work coming soon.</p>'}</section>`}
 
 function project(slug){const i=P.findIndex(p=>p.slug===slug),p=P[i];if(!p)return home();const n=P[(i+1)%P.length];
  const v=player(p.video,p.title);
@@ -41,7 +41,6 @@ function project(slug){const i=P.findIndex(p=>p.slug===slug),p=P[i];if(!p)return
  ${p.credits?.length?`<dl class="credits">${p.credits.map(([k,x])=>`<dt>${esc(k)}</dt><dd>${esc(x)}</dd>`).join('')}</dl>`:''}
  <a class="next" href="#/work/${esc(n.slug)}"><span class="mute">Next project</span><b>${esc(n.title)}</b></a></article>`}
 
-const commercial=()=>{const c=P.filter(p=>p.type==='Commercial');return `<section class="page"><h1 class="t">Commercial</h1><div class="grid" style="margin-top:48px">${c.length?c.map(card).join(''):'<p class="mute">Commercial work coming soon.</p>'}</div></section>`};
 const scrapbook=()=>`<section class="page"><h1 class="t">Scrapbook</h1><p class="mute" style="margin-top:20px;max-width:50ch">${esc(B.intro||'')}</p><div class="scrap">${(B.photos||[]).map(p=>img(p.src,p.alt||p.caption||'Photograph')).join('')}</div></section>`;
 function about(){const a=S.about||{};
  return `<section class="page"><h1 class="t">About</h1><div class="about">${img(a.portrait,S.name,'',1)}<div>${(a.paragraphs||[]).map(t=>`<p>${esc(t)}</p>`).join('')}
@@ -52,7 +51,7 @@ const contact=()=>`<section class="page contact"><h1 class="t">Contact</h1><p st
  <a class="big" href="mailto:${esc(S.email)}">${esc(S.email)}</a><ul>${(S.links||[]).filter(l=>l.url).map(l=>`<li><a class="link-btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join('')}</ul></section>`;
 
 function route(){const [,v,slug]=location.hash.split('/');
- const view=v==='work'&&slug?project(slug):v==='all'?all():v==='commercial'?commercial():v==='scrapbook'?scrapbook():v==='about'?about():v==='contact'?contact():home();
+ const view=v==='work'&&slug?project(slug):v==='all'?all():v==='scrapbook'?scrapbook():v==='about'?about():v==='contact'?contact():home();
  app.innerHTML=view+`<footer><span>© ${new Date().getFullYear()} ${esc(S.name)}</span><span>${esc(S.location)}</span></footer>`;
  app.classList.remove('in');void app.offsetWidth;app.classList.add('in');
  document.querySelectorAll('header nav a').forEach(a=>a.toggleAttribute('aria-current',a.hash==='#/'+(v||'')||(v==='work'&&a.hash==='#/work')));
