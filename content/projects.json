@@ -12,6 +12,18 @@
     "credits": [["Artist", "Harrlow"], ["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"]]
   },
   {
+    "slug": "maeve",
+    "title": "Maeve",
+    "type": "Narrative short",
+    "year": "2025",
+    "location": "",
+    "video": "https://vimeo.com/1172975771",
+    "cover": "images/projects/maeve/cover.jpg",
+    "description": ["In the aftermath of a loved one’s death, Maeve travels to the beautiful coast of Sonoma, hoping solitude will bring clarity."],
+    "stills": [{ "src": "images/projects/maeve/01.jpg" }],
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"]]
+  },
+    {
     "slug": "caoirigh",
     "title": "Caoirigh",
     "type": "Documentary",
@@ -26,18 +38,6 @@
       { "src": "images/projects/caoirigh/03.jpg", "half": true }
     ],
     "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"], ["Format", "Digital"]]
-  },
-  {
-    "slug": "maeve",
-    "title": "Maeve",
-    "type": "Narrative short",
-    "year": "2025",
-    "location": "",
-    "video": "https://vimeo.com/1172975771",
-    "cover": "images/projects/maeve/cover.jpg",
-    "description": ["In the aftermath of a loved one’s death, Maeve travels to the beautiful coast of Sonoma, hoping solitude will bring clarity."],
-    "stills": [{ "src": "images/projects/maeve/01.jpg" }],
-    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "crumhorn-at-the-function",
@@ -63,7 +63,7 @@
     "cover": "images/projects/phoebe/cover.jpg",
     "description": ["A lonely college student finds companionship with an unexpected friend."],
     "stills": [{ "src": "images/projects/phoebe/01.jpg" }],
-    "credits": [["Written, Directed and Shot by", "Ryder Koll-Bravmann"]]
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "eden",
@@ -76,6 +76,6 @@
     "cover": "images/projects/eden/cover.jpg",
     "description": ["A woman’s intimate connection with nature intensifies toward a moment of overwhelming transformation."],
     "stills": [{ "src": "images/projects/eden/01.jpg" }],
-    "credits": [["Written, Directed and Shot by", "Ryder Koll-Bravmann"]]
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"]]
   }
 ]
