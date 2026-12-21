@@ -22,9 +22,9 @@
       ["Education", "Carleton College, BA Cinema and Media Studies and Art History, 2026"]
     ]
   },
-  "links": [
-    { "label": "Instagram", "url": "https://www.instagram.com/ryderkollbravmann/" },
-    { "label": "Vimeo", "url": "https://vimeo.com/user119719072?fl=pp&fe=sh" }
-    { "label": "LinkedIn," "url": "https://www.linkedin.com/in/ryder-koll-bravmann/" }
+    "links": [
+    { "label": "Instagram", "url": "https://instagram.com/yourhandle" },
+    { "label": "Vimeo", "url": "https://vimeo.com/yourpage" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ryder-koll-bravmann/" }
   ]
 }
