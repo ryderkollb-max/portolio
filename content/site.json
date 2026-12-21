@@ -23,7 +23,8 @@
     ]
   },
   "links": [
-    { "label": "Instagram", "url": "" },
-    { "label": "Vimeo", "url": "" }
+    { "label": "Instagram", "url": "https://www.instagram.com/ryderkollbravmann/" },
+    { "label": "Vimeo", "url": "https://vimeo.com/user119719072?fl=pp&fe=sh" }
+    { "label": "LinkedIn," "url": "https://www.linkedin.com/in/ryder-koll-bravmann/" }
   ]
 }
