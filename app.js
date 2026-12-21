@@ -1,6 +1,6 @@
 // Renders the whole site from /content/site.json and /content/projects.json
 const app=document.getElementById('app'),dlg=document.getElementById('reel'),box=document.getElementById('reel-box');
-let S,P;
+let S,P,B;
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const isFile=u=>/\.(mp4|webm|mov)(\?|$)/i.test(u||'');
 const img=(src,alt='',cls='',eager)=>src?`<img class="${cls}" src="${esc(src)}" alt="${esc(alt)}" ${eager?'':'loading="lazy"'} decoding="async" onerror="this.remove()">`:'';
@@ -20,7 +20,17 @@ function hero(){const r=S.reel||{},L=r.loop||'';let m='';
  else m=img(r.poster,'','',1);
  return `<section class="hero">${m}<div class="hero-in"><div><h1>${esc(S.name)}</h1><p>${esc(S.role)}</p></div>${r.full?'<button class="link-btn" id="watch">Watch reel with sound</button>':''}</div></section>`}
 
-const home=()=>hero()+`<section class="work" id="work">${P.map(p=>`<a class="card" href="#/work/${esc(p.slug)}"><figure>${img(p.cover,p.title)}</figure><div class="meta"><h2>${esc(p.title)}</h2><span>${esc([p.type,p.year].filter(Boolean).join(', '))}</span></div></a>`).join('')}</section>`;
+// Thumbnail: your cover image; if it is missing, YouTube videos fall back to YouTube's own thumbnail.
+const ytId=u=>(String(u).match(/(?:youtu\.be\/|v=|embed\/)([\w-]{11})/)||[])[1];
+function cardImg(p){const y=ytId(p.video),f=y?`https://i.ytimg.com/vi/${y}/hqdefault.jpg`:'';
+ const fb=f?`this.onerror=()=>this.remove();this.src='${f}'`:/vimeo\.com/.test(p.video||'')?`vthumb(this,'${esc(p.video)}')`:'this.remove()';
+ return `<img src="${esc(p.cover||'missing.jpg')}" alt="${esc(p.title)}" loading="lazy" decoding="async" onerror="${fb}">`}
+// Best-effort Vimeo thumbnail when no cover image has been uploaded
+window.vthumb=(el,u)=>{el.onerror=()=>el.remove();fetch('https://vimeo.com/api/oembed.json?width=1280&url='+encodeURIComponent(u)).then(r=>r.json()).then(j=>{el.src=j.thumbnail_url}).catch(()=>el.remove())};
+const card=p=>`<a class="card" href="#/work/${esc(p.slug)}"><figure data-l="${p.video?'Play':'View'}">${cardImg(p)}</figure><div class="meta"><h2>${esc(p.title)}</h2><span>${esc([p.type,p.year].filter(Boolean).join(', '))}</span></div></a>`;
+const home=()=>{const f=P.filter(p=>p.featured);return hero()+`<section class="featured" id="work"><h2 class="sec">Selected work</h2><div class="grid">${(f.length?f:P).map(card).join('')}</div><a class="more" href="#/all">View all work</a></section>`};
+function all(){const types=[...new Set(P.map(p=>p.type).filter(Boolean))];
+ return `<section class="page"><h1 class="t">All work</h1><div class="filters"><button class="link-btn on" data-f="">All</button>${types.map(t=>`<button class="link-btn" data-f="${esc(t)}">${esc(t)}</button>`).join('')}</div><div class="grid">${P.map(p=>`<div class="gi" data-t="${esc(p.type)}">${card(p)}</div>`).join('')}</div></section>`}
 
 function project(slug){const i=P.findIndex(p=>p.slug===slug),p=P[i];if(!p)return home();const n=P[(i+1)%P.length];
  const v=player(p.video,p.title);
@@ -31,6 +41,8 @@ function project(slug){const i=P.findIndex(p=>p.slug===slug),p=P[i];if(!p)return
  ${p.credits?.length?`<dl class="credits">${p.credits.map(([k,x])=>`<dt>${esc(k)}</dt><dd>${esc(x)}</dd>`).join('')}</dl>`:''}
  <a class="next" href="#/work/${esc(n.slug)}"><span class="mute">Next project</span><b>${esc(n.title)}</b></a></article>`}
 
+const commercial=()=>{const c=P.filter(p=>p.type==='Commercial');return `<section class="page"><h1 class="t">Commercial</h1><div class="grid" style="margin-top:48px">${c.length?c.map(card).join(''):'<p class="mute">Commercial work coming soon.</p>'}</div></section>`};
+const scrapbook=()=>`<section class="page"><h1 class="t">Scrapbook</h1><p class="mute" style="margin-top:20px;max-width:50ch">${esc(B.intro||'')}</p><div class="scrap">${(B.photos||[]).map(p=>img(p.src,p.alt||p.caption||'Photograph')).join('')}</div></section>`;
 function about(){const a=S.about||{};
  return `<section class="page"><h1 class="t">About</h1><div class="about">${img(a.portrait,S.name,'',1)}<div>${(a.paragraphs||[]).map(t=>`<p>${esc(t)}</p>`).join('')}
  <dl class="facts">${(a.facts||[]).map(([k,x])=>`<dt class="mute">${esc(k)}</dt><dd>${esc(x)}</dd>`).join('')}</dl></div></div></section>`}
@@ -40,19 +52,22 @@ const contact=()=>`<section class="page contact"><h1 class="t">Contact</h1><p st
  <a class="big" href="mailto:${esc(S.email)}">${esc(S.email)}</a><ul>${(S.links||[]).filter(l=>l.url).map(l=>`<li><a class="link-btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a></li>`).join('')}</ul></section>`;
 
 function route(){const [,v,slug]=location.hash.split('/');
- const view=v==='work'&&slug?project(slug):v==='about'?about():v==='contact'?contact():home();
+ const view=v==='work'&&slug?project(slug):v==='all'?all():v==='commercial'?commercial():v==='scrapbook'?scrapbook():v==='about'?about():v==='contact'?contact():home();
  app.innerHTML=view+`<footer><span>© ${new Date().getFullYear()} ${esc(S.name)}</span><span>${esc(S.location)}</span></footer>`;
  app.classList.remove('in');void app.offsetWidth;app.classList.add('in');
  document.querySelectorAll('header nav a').forEach(a=>a.toggleAttribute('aria-current',a.hash==='#/'+(v||'')||(v==='work'&&a.hash==='#/work')));
  const sec=v==='work'&&!slug?document.getElementById('work'):null;
  sec?sec.scrollIntoView():window.scrollTo(0,0);
- const t=slug&&P.find(p=>p.slug===slug)?.title;document.title=(t||(v?v[0].toUpperCase()+v.slice(1):S.role))+' | '+S.name;
+ const t=slug&&P.find(p=>p.slug===slug)?.title;document.title=(t||(v==='all'?'All work':v?v[0].toUpperCase()+v.slice(1):S.role))+' | '+S.name;
+ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.gi').forEach(g=>g.hidden=!!b.dataset.f&&g.dataset.t!==b.dataset.f)});
+ document.querySelectorAll('.scrap img').forEach(i=>i.onclick=()=>{lbi.src=i.src;lb.showModal()});
  const w=document.getElementById('watch');if(w)w.onclick=()=>{box.innerHTML=player(S.reel.full,'Reel');dlg.showModal()}}
 
+const lb=document.getElementById('lb'),lbi=document.getElementById('lb-img');lb.onclick=()=>lb.close();
 dlg.addEventListener('close',()=>box.innerHTML='');
 document.getElementById('reel-x').onclick=()=>dlg.close();
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 
-Promise.all(['content/site.json','content/projects.json'].map(u=>fetch(u).then(r=>r.json()))).then(([s,p])=>{
- S=s;P=p;document.getElementById('brand').textContent=S.name;addEventListener('hashchange',route);route()})
+Promise.all(['content/site.json','content/projects.json','content/scrapbook.json'].map(u=>fetch(u).then(r=>r.json()).catch(()=>u.includes('scrapbook')?{photos:[]}:Promise.reject()))).then(([s,p,b])=>{
+ S=s;P=p;B=b;document.getElementById('brand').textContent=S.name;addEventListener('hashchange',route);route()})
  .catch(()=>app.innerHTML='<p class="page">Content failed to load. Check that content/site.json and content/projects.json are valid JSON.</p>');
