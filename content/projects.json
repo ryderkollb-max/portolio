@@ -1,5 +1,18 @@
 [
   {
+    "slug": "calvin-hoe",
+    "title": "Calvin Hoe",
+    "type": "Documentary",
+    "year": "2027",
+    "location": "",
+    "featured": true,
+    "video": "",
+    "cover": "",
+    "description": [""],
+    "stills": [{ "src": "images/projects/violet-hour/01.jpg" }],
+    "credits": ["Director", "Britton Caillouette"], ["Cinematography", "Ryder Koll-Bravmann"]]
+  },
+  {
     "slug": "violet-hour",
     "title": "Violet Hour",
     "type": "Music video",
