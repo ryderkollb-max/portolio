@@ -1,5 +1,5 @@
 [
-  {
+ {
     "slug": "calvin-hoe",
     "title": "Calvin Hoe",
     "type": "Documentary",
@@ -8,9 +8,9 @@
     "featured": true,
     "video": "",
     "cover": "Screenshot 2026-12-14 at 11.28.32 AM.png",
-    "description": [""],
-    "stills": [{ "src": "images/projects/violet-hour/01.jpg" }],
-    "credits": ["Director", "Britton Caillouette"], ["Cinematography", "Ryder Koll-Bravmann"]
+    "description": [],
+    "stills": [],
+    "credits": [["Director", "Britton Caillouette"], ["Cinematography", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "violet-hour",
