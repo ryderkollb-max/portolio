@@ -29,8 +29,8 @@ function cardImg(p){const y=ytId(p.video),f=y?`https://i.ytimg.com/vi/${y}/hqdef
 window.vthumb=(el,u)=>{el.onerror=()=>el.remove();fetch('https://vimeo.com/api/oembed.json?width=1280&url='+encodeURIComponent(u)).then(r=>r.json()).then(j=>{el.src=j.thumbnail_url}).catch(()=>el.remove())};
 const card=p=>`<a class="card" href="#/work/${esc(p.slug)}"><figure data-l="${p.video?'Play':'View'}">${cardImg(p)}</figure><div class="meta"><h2>${esc(p.title)}</h2><span>${esc([p.type,p.year].filter(Boolean).join(', '))}</span></div></a>`;
 const home=()=>{const f=P.filter(p=>p.featured);return hero()+`<section class="featured" id="work"><h2 class="sec">Selected work</h2><div class="grid">${(f.length?f:P).map(card).join('')}</div><a class="more" href="#/all">View all work</a></section>`};
-function all(){const types=[...new Set(P.map(p=>p.type).filter(Boolean))];
- return `<section class="page"><h1 class="t">All work</h1><div class="filters"><button class="link-btn on" data-f="">All</button>${types.map(t=>`<button class="link-btn" data-f="${esc(t)}">${esc(t)}</button>`).join('')}</div><div class="grid">${P.map(p=>`<div class="gi" data-t="${esc(p.type)}">${card(p)}</div>`).join('')}</div></section>`}
+function all(){const types=[...new Set(P.map(p=>p.type).filter(t=>t&&t!=='Commercial')),'Commercial'];
+ return `<section class="page"><h1 class="t">All work</h1><div class="filters"><button class="link-btn on" data-f="">All</button>${types.map(t=>`<button class="link-btn" data-f="${esc(t)}">${esc(t)}</button>`).join('')}</div><div class="grid">${P.map(p=>`<div class="gi" data-t="${esc(p.type)}">${card(p)}</div>`).join('')}</div><p class="mute" id="none" hidden>Commercial work coming soon.</p></section>`}
 
 function project(slug){const i=P.findIndex(p=>p.slug===slug),p=P[i];if(!p)return home();const n=P[(i+1)%P.length];
  const v=player(p.video,p.title);
@@ -59,7 +59,7 @@ function route(){const [,v,slug]=location.hash.split('/');
  const sec=v==='work'&&!slug?document.getElementById('work'):null;
  sec?sec.scrollIntoView():window.scrollTo(0,0);
  const t=slug&&P.find(p=>p.slug===slug)?.title;document.title=(t||(v==='all'?'All work':v?v[0].toUpperCase()+v.slice(1):S.role))+' | '+S.name;
- document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.gi').forEach(g=>g.hidden=!!b.dataset.f&&g.dataset.t!==b.dataset.f)});
+ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.gi').forEach(g=>g.hidden=!!b.dataset.f&&g.dataset.t!==b.dataset.f);const n=document.getElementById('none');if(n)n.hidden=!!document.querySelector('.gi:not([hidden])')});
  document.querySelectorAll('.scrap img').forEach(i=>i.onclick=()=>{lbi.src=i.src;lb.showModal()});
  const w=document.getElementById('watch');if(w)w.onclick=()=>{box.innerHTML=player(S.reel.full,'Reel');dlg.showModal()}}
 
