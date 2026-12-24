@@ -5,9 +5,9 @@
   "email": "ryderkollb@icloud.com",
   "contactNote": "Available for documentary, narrative, music video and commercial work. Tell me about the project, the format, and the dates.",
   "reel": {
-    "loop": "",
+    "loop": "reel-loop.mp4",
     "full": "reel-loop.mp4",
-    "poster": "images/reel-poster.jpg"
+    "poster": "reel-loop.mp4"
   },
   "about": {
     "portrait": "Screenshot 2026-12-21 at 5.09.25 PM.png",
