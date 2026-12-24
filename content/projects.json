@@ -1,4 +1,17 @@
 [
+    {
+    "slug": "calvin-hoe",
+    "title": "Calvin Hoe—Coming Soon",
+    "type": "Documentary",
+    "year": "2027",
+    "location": "",
+    "featured": true,
+    "video": "",
+    "cover": "Screenshot 2026-12-14 at 11.28.32 AM.png",
+    "description": [],
+    "stills": [],
+    "credits": [["Director", "Britton Caillouette"], ["Cinematographer", "Ryder Koll-Bravmann"]]
+  },
    {
     "slug": "farm-league-x-britton-caillouette-hawaiian-airlines-bts",
     "title": "Farm League x Britton Caillouette Hawaiian Airlines BTS",
@@ -11,19 +24,6 @@
     "description": ["BTS for the Hawaiian Airlines campaign Seekers, directed by Britton Caillouette."],
     "stills": [],
     "credits": [["Director", "Britton Caillouette"], ["Cinematographer", "Ryder Koll-Bravmann"], ["Editor", "Ryder Koll-Bravmann"]]
-  },
- {
-    "slug": "calvin-hoe",
-    "title": "Calvin Hoe—Coming Soon",
-    "type": "Documentary",
-    "year": "2027",
-    "location": "",
-    "featured": true,
-    "video": "",
-    "cover": "Screenshot 2026-12-14 at 11.28.32 AM.png",
-    "description": [],
-    "stills": [],
-    "credits": [["Director", "Britton Caillouette"], ["Cinematographer", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "violet-hour",
