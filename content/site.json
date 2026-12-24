@@ -6,7 +6,7 @@
   "contactNote": "Available for documentary, narrative, music video and commercial work. Tell me about the project, the format, and the dates.",
   "reel": {
     "loop": "",
-    "full": "",
+    "full": "reel-loop.mp4",
     "poster": "images/reel-poster.jpg"
   },
   "about": {
