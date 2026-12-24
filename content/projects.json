@@ -1,4 +1,17 @@
 [
+   {
+    "slug": "farm-league-x-britton-caillouette-hawaiian-airlines-bts",
+    "title": "Farm League x Britton Caillouette Hawaiian Airlines BTS",
+    "type": "Commercial",
+    "year": "2026",
+    "location": "",
+    "featured": false,
+    "video": "https://vimeo.com/1257842105?share=copy&fl=sv&fe=ci",
+    "cover": "images/projects/coors-banquet/cover.jpg",
+    "description": ["BTS for the Hawaiian Airlines campaign Seekers, directed by Britton Caillouette."],
+    "stills": [],
+    "credits": [["Director", "Britton Caillouette"], ["Cinematographer", "Ryder Koll-Bravmann"], ["Editor", "Ryder Koll-Bravmann"]]
+  },
  {
     "slug": "calvin-hoe",
     "title": "Calvin Hoe—Coming Soon",
@@ -10,7 +23,7 @@
     "cover": "Screenshot 2026-12-14 at 11.28.32 AM.png",
     "description": [],
     "stills": [],
-    "credits": [["Director", "Britton Caillouette"], ["Cinematography", "Ryder Koll-Bravmann"]]
+    "credits": [["Director", "Britton Caillouette"], ["Cinematographer", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "violet-hour",
@@ -23,7 +36,7 @@
     "cover": "Screenshot 2026-12-07 at 9.45.58 AM.png",
     "description": ["\"Violet Hour\" by Harrlow, from the album Dumb Luck."],
     "stills": [{ "src": "images/projects/violet-hour/01.jpg" }],
-    "credits": [["Artist", "Harrlow"], ["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"]]
+    "credits": [["Artist", "Harrlow"], ["Directors", "Ryder Koll-Bravmann and Adiana Contreras"], ["Cinematographer", "Ryder Koll-Bravmann"], ["Editor", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "maeve",
@@ -36,7 +49,7 @@
     "cover": "Screenshot 2026-12-07 at 9.53.53 AM.png",
     "description": ["In the aftermath of a loved one’s death, Maeve travels to the beautiful coast of Sonoma, hoping solitude will bring clarity."],
     "stills": [{ "src": "images/projects/maeve/01.jpg" }],
-    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"]]
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "caoirigh",
@@ -53,7 +66,7 @@
       { "src": "images/projects/caoirigh/02.jpg", "half": true },
       { "src": "images/projects/caoirigh/03.jpg", "half": true }
     ],
-    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"], ["Format", "Digital"]]
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "crumhorn-at-the-function",
@@ -66,7 +79,7 @@
     "cover": "Screenshot 2026-12-21 at 11.43.31 AM.png",
     "description": ["After his early music quartet's last recital before college graduation, Jake has an unexpected run-in with his freshman year roommate and decides he must play one more show."],
     "stills": [{ "src": "images/projects/crumhorn-at-the-function/01.jpg" }],
-    "credits": [["Written and Directed by", "Nativ Berkovitz-Rave and Ryan Bernstein"], ["Director of Photography", "Ryder Koll-Bravmann"]]
+    "credits": [["Writers", "Nativ Berkovitz-Rave and Ryan Bernstein"], ["Directors", "Nativ Berkovitz-Rave and Ryan Bernstein"], ["Cinematographer", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "phoebe",
@@ -79,7 +92,7 @@
     "cover": "Screenshot 2026-12-21 at 11.48.05 AM.png",
     "description": ["A lonely college student finds companionship with an unexpected friend."],
     "stills": [{ "src": "images/projects/phoebe/01.jpg" }],
-    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"]]
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "eden",
@@ -92,6 +105,6 @@
     "cover": "Screenshot 2026-12-23 at 8.35.24 AM.png",
     "description": ["A woman’s intimate connection with nature intensifies toward a moment of overwhelming transformation."],
     "stills": [{ "src": "images/projects/eden/01.jpg" }],
-    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematography", "Ryder Koll-Bravmann"]]
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"]]
   }
 ]
