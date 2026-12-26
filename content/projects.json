@@ -36,7 +36,7 @@
     "cover": "Screenshot 2026-12-07 at 9.45.58 AM.png",
     "description": ["\"Violet Hour\" by Harrlow, from the album Dumb Luck."],
     "stills": [{ "src": "images/projects/violet-hour/01.jpg" }],
-    "credits": [["Artist", "Harrlow"], ["Directors", "Ryder Koll-Bravmann and Adiana Contreras"], ["Cinematographer", "Ryder Koll-Bravmann"], ["Editor", "Ryder Koll-Bravmann"]]
+    "credits": [["Artist", "Harrlow"], ["Directors", "Ryder Koll-Bravmann and Adiana Contreras"], ["Cinematographer", "Ryder Koll-Bravmann"], ["Editors", "Ryder Koll-Bravmann and Adiana Contreras"]]
   },
   {
     "slug": "maeve",
@@ -49,7 +49,7 @@
     "cover": "Screenshot 2026-12-07 at 9.53.53 AM.png",
     "description": ["In the aftermath of a loved one’s death, Maeve travels to the beautiful coast of Sonoma, hoping solitude will bring clarity."],
     "stills": [{ "src": "images/projects/maeve/01.jpg" }],
-    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"]]
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"], ["Editor", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "caoirigh",
@@ -66,7 +66,7 @@
       { "src": "images/projects/caoirigh/02.jpg", "half": true },
       { "src": "images/projects/caoirigh/03.jpg", "half": true }
     ],
-    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"]]
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"], ["Editor", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "crumhorn-at-the-function",
@@ -92,9 +92,22 @@
     "cover": "Screenshot 2026-12-21 at 11.48.05 AM.png",
     "description": ["A lonely college student finds companionship with an unexpected friend."],
     "stills": [{ "src": "images/projects/phoebe/01.jpg" }],
-    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"]]
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"], ["Editor", "Ryder Koll-Bravmann"]]
   },
   {
+    "slug": "sense-of-place-art-and-ecology-in-tallgrass-prairie",
+    "title": "Sense of Place: Art and Ecology in Tallgrass Prairie",
+    "type": "Commercial",
+    "year": "2025",
+    "location": "",
+    "featured": false,
+    "video": "https://www.youtube.com/watch?v=RXppFh2hSiA",
+    "cover": "Screenshot 2026-12-24 at 9.46.38 AM.png",
+    "description": ["Experience the intersection of art and ecology in Sense of Place: Art and Ecology in Tallgrass Prairie at Carleton College. Through fieldwork, artistic expression, and ecological study, students explore the Tallgrass Prairie ecosystem, culminating in a gallery exhibition. Watch as they discover how science and creativity come together to deepen their connection to the landscape!"],
+    "stills": [],
+    "credits": [["Director", "Ryder Koll-Bravmann and Harry Pound"], ["Cinematographer", "Ryder Koll-Bravmann and Harry Pound"], ["Editor", "Ryder Koll-Bravmann"]]
+   },
+    {
     "slug": "eden",
     "title": "Eden",
     "type": "Narrative short",
@@ -105,7 +118,7 @@
     "cover": "Screenshot 2026-12-23 at 8.35.24 AM.png",
     "description": ["A woman’s intimate connection with nature intensifies toward a moment of overwhelming transformation."],
     "stills": [{ "src": "images/projects/eden/01.jpg" }],
-    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"]]
+    "credits": [["Director", "Ryder Koll-Bravmann"], ["Cinematographer", "Ryder Koll-Bravmann"], ["Editor", "Ryder Koll-Bravmann"]]
   },
   {
     "slug": "off-campus-studies-at-carleton-college",
