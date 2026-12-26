@@ -98,3 +98,9 @@ dialog#lb{width:auto;background:transparent}
  .card figure::after{content:attr(data-l);position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:400;letter-spacing:.18em;text-transform:uppercase;background:rgba(0,0,0,.38);opacity:0;transition:opacity .35s}
  .card:hover figure::after{opacity:1}
 }
+/* Scrapbook collage */
+.scrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;columns:auto;gap:clamp(28px,5vw,80px) clamp(18px,4vw,64px);margin-top:64px}
+.scrap img{width:var(--w);max-width:92vw;height:auto;margin:var(--y) 0 0;break-inside:auto;opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s ease}
+.scrap img.in{opacity:1;transform:none}
+.scrap img.in:hover{opacity:.85}
+@media(max-width:760px){.scrap img{width:calc(var(--w)*2)}}
