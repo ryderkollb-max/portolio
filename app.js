@@ -42,7 +42,10 @@ function project(slug){const i=P.findIndex(p=>p.slug===slug),p=P[i];if(!p)return
  <a class="next" href="#/work/${esc(n.slug)}"><span class="mute">Next project</span><b>${esc(n.title)}</b></a></article>`}
 
 const commercial=()=>{const c=P.filter(p=>p.type==='Commercial');return `<section class="page"><h1 class="t">Commercial</h1><div class="grid" style="margin-top:48px">${c.length?c.map(card).join(''):'<p class="mute">Commercial work coming soon.</p>'}</div></section>`};
-const scrapbook=()=>`<section class="page"><h1 class="t">Scrapbook</h1><p class="mute" style="margin-top:20px;max-width:50ch">${esc(B.intro||'')}</p><div class="scrap">${(B.photos||[]).map(p=>img(p.src,p.alt||p.caption||'Photograph')).join('')}</div></section>`;
+const scrapbook=()=>{const ph=(B.photos||[]).map(p=>typeof p==='string'?{src:'images/scrapbook/'+p}:p);
+ if(B.shuffle!==false)for(let i=ph.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ph[i],ph[j]]=[ph[j],ph[i]]}
+ const W=[22,28,34,40],R=a=>a[Math.floor(Math.random()*a.length)];
+ return `<section class="page"><h1 class="t">Scrapbook</h1><p class="mute" style="margin-top:20px;max-width:50ch">${esc(B.intro||'')}</p><div class="scrap">${ph.map(p=>`<img src="${esc(p.src)}" alt="${esc(p.alt||p.caption||'Photograph')}" loading="lazy" decoding="async" style="--w:${R(W)}vw;--y:${Math.round(Math.random()*90-20)}px" onerror="this.remove()">`).join('')}</div></section>`};
 function about(){const a=S.about||{};
  return `<section class="page"><h1 class="t">About</h1><div class="about">${img(a.portrait,S.name,'',1)}<div>${(a.paragraphs||[]).map(t=>`<p>${esc(t)}</p>`).join('')}
  <dl class="facts">${(a.facts||[]).map(([k,x])=>`<dt class="mute">${esc(k)}</dt><dd>${esc(x)}</dd>`).join('')}</dl></div></div></section>`}
@@ -61,6 +64,7 @@ function route(){const [,v,slug]=location.hash.split('/');
  const t=slug&&P.find(p=>p.slug===slug)?.title;document.title=(t||(v==='all'?'All work':v?v[0].toUpperCase()+v.slice(1):S.role))+' | '+S.name;
  document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.gi').forEach(g=>g.hidden=!!b.dataset.f&&g.dataset.t!==b.dataset.f);const n=document.getElementById('none');if(n)n.hidden=!!document.querySelector('.gi:not([hidden])')});
  document.querySelectorAll('.scrap img').forEach(i=>i.onclick=()=>{lbi.src=i.src;lb.showModal()});
+ {const im=document.querySelectorAll('.scrap img');if(window.IntersectionObserver){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});im.forEach(i=>io.observe(i))}else im.forEach(i=>i.classList.add('in'))}
  const w=document.getElementById('watch');if(w)w.onclick=()=>{box.innerHTML=player(S.reel.full,'Reel');dlg.showModal()}}
 
 const lb=document.getElementById('lb'),lbi=document.getElementById('lb-img');lb.onclick=()=>lb.close();
