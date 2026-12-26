@@ -34,9 +34,9 @@
     "featured": true,
     "video": "https://www.youtube.com/watch?v=BjZnmRyV1oA",
     "cover": "Screenshot 2026-12-07 at 9.45.58 AM.png",
-    "description": ["\"Violet Hour\" by Harrlow, from the album Dumb Luck."],
+    "description": ["\"Violet Hour\" by Harlow, from the album Dumb Luck."],
     "stills": [{ "src": "images/projects/violet-hour/01.jpg" }],
-    "credits": [["Artist", "Harrlow"], ["Directors", "Ryder Koll-Bravmann and Adiana Contreras"], ["Cinematographer", "Ryder Koll-Bravmann"], ["Editors", "Ryder Koll-Bravmann and Adiana Contreras"]]
+    "credits": [["Artist", "Harlow"], ["Directors", "Ryder Koll-Bravmann and Adiana Contreras"], ["Cinematographer", "Ryder Koll-Bravmann"], ["Editors", "Ryder Koll-Bravmann and Adiana Contreras"]]
   },
   {
     "slug": "maeve",
